@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+
+# Generated example outputs (not meant to be tracked)
+examples/generated-app/
+*.pkl
+
+# Node (for any generated frontends people test locally)
+node_modules/
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
