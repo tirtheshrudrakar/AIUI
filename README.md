@@ -71,6 +71,14 @@ npm run dev
 3. **Generate** -- fills in a hand-designed React + FastAPI template with
    your model's real feature names using Jinja2
 
+   ## Attendance
+   Tirthesh Rudrakar
+   6/6,13/6,20/6,27/6,
+   4/7,11/7,25/7,
+   1/8,8/8,15/8,29/8,
+   5/9,12/9,26/9,
+   3/10,10/10,17/10,24/10,31/10
+
 ## Roadmap
 
 - [x] Classifier template (numeric inputs)
