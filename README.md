@@ -72,7 +72,7 @@ npm run dev
    your model's real feature names using Jinja2
 
    ## Attendance
-   Tirthesh Rudrakar
+   Tirthesh Rudrakar\
    6/6,13/6,20/6,27/6\
    4/7,11/7,25/7\
    1/8,8/8,15/8,29/8\
